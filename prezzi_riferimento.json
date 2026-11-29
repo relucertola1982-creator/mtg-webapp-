@@ -4,13 +4,13 @@
     "set": "Secrets of Strixhaven Mystical Archive",
     "set_code": "SOA",
     "collector_number": "62",
-    "prezzo": 3.11,
+    "prezzo": 3.05,
     "foil": true,
     "finish": "foil",
     "language": "en",
     "frame_effects": "showcase,inverted",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:06:46.218810"
+    "ultimo_aggiornamento": "2026-11-29T17:16:48.539182"
   },
   "SOS_316_normal_en": {
     "nome": "Exhibition Tidecaller",
@@ -23,7 +23,7 @@
     "language": "en",
     "frame_effects": "extendedart",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:06:46.571732"
+    "ultimo_aggiornamento": "2026-11-29T17:16:48.868855"
   },
   "SOC_69_normal_en": {
     "nome": "Expansion Algorithm",
@@ -36,33 +36,33 @@
     "language": "en",
     "frame_effects": "extendedart",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:06:46.917132"
+    "ultimo_aggiornamento": "2026-11-29T17:16:49.203638"
   },
   "SOC_78_normal_en": {
     "nome": "Stensian Sanguinist // Exsanguinate",
     "set": "Secrets of Strixhaven Commander",
     "set_code": "SOC",
     "collector_number": "78",
-    "prezzo": 6.23,
+    "prezzo": 6.48,
     "foil": false,
     "finish": "normal",
     "language": "en",
     "frame_effects": "extendedart",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:06:47.253472"
+    "ultimo_aggiornamento": "2026-11-29T17:16:49.522618"
   },
   "SOS_302_foil_en": {
     "nome": "Dreamroot Cascade",
     "set": "Secrets of Strixhaven",
     "set_code": "SOS",
     "collector_number": "302",
-    "prezzo": 2.57,
+    "prezzo": 2.54,
     "foil": true,
     "finish": "foil",
     "language": "en",
     "frame_effects": "inverted",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:06:47.511815"
+    "ultimo_aggiornamento": "2026-11-29T17:16:49.848189"
   },
   "SOS_145_foil_en": {
     "nome": "Emeritus of Abundance // Regrowth",
@@ -75,7 +75,7 @@
     "language": "en",
     "frame_effects": "",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:06:47.838224"
+    "ultimo_aggiornamento": "2026-11-29T17:16:50.183362"
   },
   "SOS_99_foil_en": {
     "nome": "Scheming Silvertongue // Sign in Blood",
@@ -88,7 +88,7 @@
     "language": "en",
     "frame_effects": "",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:06:48.167918"
+    "ultimo_aggiornamento": "2026-11-29T17:16:50.498865"
   },
   "SOS_293_foil_en": {
     "nome": "Tragedy Feaster",
@@ -101,7 +101,7 @@
     "language": "en",
     "frame_effects": "inverted",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:06:48.480730"
+    "ultimo_aggiornamento": "2026-11-29T17:16:50.819126"
   },
   "SOS_30_foil_en": {
     "nome": "Restoration Seminar",
@@ -114,20 +114,20 @@
     "language": "en",
     "frame_effects": "",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:06:48.811792"
+    "ultimo_aggiornamento": "2026-11-29T17:16:51.136547"
   },
   "SOA_3_normal_en": {
     "nome": "Armageddon",
     "set": "Secrets of Strixhaven Mystical Archive",
     "set_code": "SOA",
     "collector_number": "3",
-    "prezzo": 7.03,
+    "prezzo": 6.88,
     "foil": false,
     "finish": "normal",
     "language": "en",
     "frame_effects": "inverted,showcase",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:06:49.135681"
+    "ultimo_aggiornamento": "2026-11-29T17:16:51.480337"
   },
   "SOA_30_foil_en": {
     "nome": "Living End",
@@ -140,33 +140,33 @@
     "language": "en",
     "frame_effects": "inverted,showcase",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:06:49.497448"
+    "ultimo_aggiornamento": "2026-11-29T17:16:51.796639"
   },
   "SOS_325_foil_en": {
     "nome": "Grave Researcher // Reanimate",
     "set": "Secrets of Strixhaven",
     "set_code": "SOS",
     "collector_number": "325",
-    "prezzo": 3.79,
+    "prezzo": 3.98,
     "foil": true,
     "finish": "foil",
     "language": "en",
     "frame_effects": "extendedart",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:06:49.816722"
+    "ultimo_aggiornamento": "2026-11-29T17:16:52.115643"
   },
   "SOA_77_normal_en": {
     "nome": "Winds of Abandon",
     "set": "Secrets of Strixhaven Mystical Archive",
     "set_code": "SOA",
     "collector_number": "77",
-    "prezzo": 9.59,
+    "prezzo": 9.37,
     "foil": false,
     "finish": "normal",
     "language": "en",
     "frame_effects": "showcase",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:06:50.166570"
+    "ultimo_aggiornamento": "2026-11-29T17:16:52.451152"
   },
   "SOS_309_foil_en": {
     "nome": "Emeritus of Truce // Swords to Plowshares",
@@ -179,20 +179,20 @@
     "language": "en",
     "frame_effects": "extendedart",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:06:50.506146"
+    "ultimo_aggiornamento": "2026-11-29T17:16:52.782098"
   },
   "SOA_104_normal_en": {
     "nome": "Brotherhood's End",
     "set": "Secrets of Strixhaven Mystical Archive",
     "set_code": "SOA",
     "collector_number": "104",
-    "prezzo": 1.77,
+    "prezzo": 1.63,
     "foil": false,
     "finish": "normal",
     "language": "en",
     "frame_effects": "showcase",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:06:50.856900"
+    "ultimo_aggiornamento": "2026-11-29T17:16:53.098861"
   },
   "SOA_169_foil_ja": {
     "nome": "Brotherhood's End",
@@ -205,20 +205,20 @@
     "language": "ja",
     "frame_effects": "showcase",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:06:51.213296"
+    "ultimo_aggiornamento": "2026-11-29T17:16:53.415061"
   },
   "SOA_51_normal_en": {
     "nome": "Crop Rotation",
     "set": "Secrets of Strixhaven Mystical Archive",
     "set_code": "SOA",
     "collector_number": "51",
-    "prezzo": 4.03,
+    "prezzo": 4.07,
     "foil": false,
     "finish": "normal",
     "language": "en",
     "frame_effects": "inverted,showcase",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:06:51.532762"
+    "ultimo_aggiornamento": "2026-11-29T17:16:53.744179"
   },
   "SOS_304_normal_en": {
     "nome": "Stormcarved Coast",
@@ -231,7 +231,7 @@
     "language": "en",
     "frame_effects": "inverted",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:06:51.874494"
+    "ultimo_aggiornamento": "2026-11-29T17:16:54.052812"
   },
   "SOS_291_normal_en": {
     "nome": "Echocasting Symposium",
@@ -244,7 +244,7 @@
     "language": "en",
     "frame_effects": "inverted",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:06:52.198328"
+    "ultimo_aggiornamento": "2026-11-29T17:16:54.376693"
   },
   "SOC_75_normal_en": {
     "nome": "Defiling Daemogoth",
@@ -257,20 +257,20 @@
     "language": "en",
     "frame_effects": "extendedart",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:06:52.516470"
+    "ultimo_aggiornamento": "2026-11-29T17:16:54.699372"
   },
   "SOS_347_normal_en": {
     "nome": "Cauldron of Essence",
     "set": "Secrets of Strixhaven",
     "set_code": "SOS",
     "collector_number": "347",
-    "prezzo": 4.12,
+    "prezzo": 4.27,
     "foil": false,
     "finish": "normal",
     "language": "en",
     "frame_effects": "extendedart",
     "quantity": 2,
-    "ultimo_aggiornamento": "2026-11-29T08:06:52.845649"
+    "ultimo_aggiornamento": "2026-11-29T17:16:55.031197"
   },
   "SOA_142_foil_ja": {
     "nome": "Winds of Abandon",
@@ -283,7 +283,7 @@
     "language": "ja",
     "frame_effects": "showcase",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:06:53.171137"
+    "ultimo_aggiornamento": "2026-11-29T17:16:55.398515"
   },
   "SOS_344_normal_en": {
     "nome": "Ark of Hunger",
@@ -296,20 +296,20 @@
     "language": "en",
     "frame_effects": "extendedart",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:06:53.498610"
+    "ultimo_aggiornamento": "2026-11-29T17:16:55.709838"
   },
   "SOS_221_foil_en": {
     "nome": "Resonating Lute",
     "set": "Secrets of Strixhaven",
     "set_code": "SOS",
     "collector_number": "221",
-    "prezzo": 1.47,
+    "prezzo": 1.42,
     "foil": true,
     "finish": "foil",
     "language": "en",
     "frame_effects": "",
     "quantity": 2,
-    "ultimo_aggiornamento": "2026-11-29T08:06:53.838929"
+    "ultimo_aggiornamento": "2026-11-29T17:16:56.022433"
   },
   "SOC_427_foil_en": {
     "nome": "Sol Ring",
@@ -322,7 +322,7 @@
     "language": "en",
     "frame_effects": "inverted",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:06:54.167067"
+    "ultimo_aggiornamento": "2026-11-29T17:16:56.336933"
   },
   "SOC_432_foil_en": {
     "nome": "Talisman of Resilience",
@@ -335,7 +335,7 @@
     "language": "en",
     "frame_effects": "inverted",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:06:54.480697"
+    "ultimo_aggiornamento": "2026-11-29T17:16:56.658212"
   },
   "SOS_339_normal_en": {
     "nome": "Emeritus of Abundance // Regrowth",
@@ -348,20 +348,20 @@
     "language": "en",
     "frame_effects": "extendedart",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:06:54.802480"
+    "ultimo_aggiornamento": "2026-11-29T17:16:56.992556"
   },
   "SOS_221_normal_en": {
     "nome": "Resonating Lute",
     "set": "Secrets of Strixhaven",
     "set_code": "SOS",
     "collector_number": "221",
-    "prezzo": 1.32,
+    "prezzo": 1.39,
     "foil": false,
     "finish": "normal",
     "language": "en",
     "frame_effects": "",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:06:55.050734"
+    "ultimo_aggiornamento": "2026-11-29T17:16:57.220561"
   },
   "SOS_201_normal_en": {
     "nome": "Lorehold, the Historian",
@@ -374,33 +374,33 @@
     "language": "en",
     "frame_effects": "legendary",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:06:55.409868"
+    "ultimo_aggiornamento": "2026-11-29T17:16:57.555375"
   },
   "SOS_264_normal_en": {
     "nome": "Sundown Pass",
     "set": "Secrets of Strixhaven",
     "set_code": "SOS",
     "collector_number": "264",
-    "prezzo": 2.35,
+    "prezzo": 2.38,
     "foil": false,
     "finish": "normal",
     "language": "en",
     "frame_effects": "",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:06:55.661009"
+    "ultimo_aggiornamento": "2026-11-29T17:16:57.873843"
   },
   "DSC_211_normal_en": {
     "nome": "Arixmethes, Slumbering Isle",
     "set": "Duskmourn: House of Horror Commander",
     "set_code": "DSC",
     "collector_number": "211",
-    "prezzo": 0.84,
+    "prezzo": 0.82,
     "foil": false,
     "finish": "normal",
     "language": "en",
     "frame_effects": "legendary",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:06:55.983236"
+    "ultimo_aggiornamento": "2026-11-29T17:16:58.218148"
   },
   "SPG_150_foil_de": {
     "nome": "Archmage Emeritus",
@@ -413,7 +413,7 @@
     "language": "de",
     "frame_effects": "inverted",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:06:56.441967"
+    "ultimo_aggiornamento": "2026-11-29T17:16:58.682739"
   },
   "SOA_135_foil_ja": {
     "nome": "Helping Hand",
@@ -426,33 +426,33 @@
     "language": "ja",
     "frame_effects": "showcase",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:06:56.791733"
+    "ultimo_aggiornamento": "2026-11-29T17:16:58.984310"
   },
   "SOA_103_normal_de": {
     "nome": "Big Score",
     "set": "Secrets of Strixhaven Mystical Archive",
     "set_code": "SOA",
     "collector_number": "103",
-    "prezzo": 2.69,
+    "prezzo": 2.59,
     "foil": false,
     "finish": "normal",
     "language": "de",
     "frame_effects": "showcase",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:06:57.268972"
+    "ultimo_aggiornamento": "2026-11-29T17:16:59.487054"
   },
   "SOS_288_normal_de": {
     "nome": "Witherbloom, the Balancer",
     "set": "Secrets of Strixhaven",
     "set_code": "SOS",
     "collector_number": "288",
-    "prezzo": 8.29,
+    "prezzo": 8.16,
     "foil": false,
     "finish": "normal",
     "language": "de",
     "frame_effects": "legendary,inverted",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:06:57.727051"
+    "ultimo_aggiornamento": "2026-11-29T17:16:59.940322"
   },
   "SOA_2_normal_ja": {
     "nome": "Angel's Grace",
@@ -465,7 +465,7 @@
     "language": "ja",
     "frame_effects": "showcase,inverted",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:06:58.196702"
+    "ultimo_aggiornamento": "2026-11-29T17:17:00.380688"
   },
   "SOC_63_normal_de": {
     "nome": "Eiganjo Dynastorian // Replenish",
@@ -478,33 +478,33 @@
     "language": "de",
     "frame_effects": "extendedart",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:06:58.651428"
+    "ultimo_aggiornamento": "2026-11-29T17:17:00.841434"
   },
   "SOS_288_foil_de": {
     "nome": "Witherbloom, the Balancer",
     "set": "Secrets of Strixhaven",
     "set_code": "SOS",
     "collector_number": "288",
-    "prezzo": 17.39,
+    "prezzo": 17.2,
     "foil": true,
     "finish": "foil",
     "language": "de",
     "frame_effects": "legendary,inverted",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:06:58.964345"
+    "ultimo_aggiornamento": "2026-11-29T17:17:01.096723"
   },
   "SOA_25_normal_de": {
     "nome": "Ad Nauseam",
     "set": "Secrets of Strixhaven Mystical Archive",
     "set_code": "SOA",
     "collector_number": "25",
-    "prezzo": 8.42,
+    "prezzo": 8.81,
     "foil": false,
     "finish": "normal",
     "language": "de",
     "frame_effects": "inverted,showcase",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:06:59.418753"
+    "ultimo_aggiornamento": "2026-11-29T17:17:01.460432"
   },
   "SOS_335_normal_de": {
     "nome": "Molten-Core Maestro",
@@ -517,7 +517,7 @@
     "language": "de",
     "frame_effects": "extendedart",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:06:59.890861"
+    "ultimo_aggiornamento": "2026-11-29T17:17:01.942102"
   },
   "SOA_132_foil_ja": {
     "nome": "Angel's Grace",
@@ -530,20 +530,20 @@
     "language": "ja",
     "frame_effects": "showcase",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:07:00.209693"
+    "ultimo_aggiornamento": "2026-11-29T17:17:02.280184"
   },
   "SOA_53_normal_de": {
     "nome": "Glimpse of Nature",
     "set": "Secrets of Strixhaven Mystical Archive",
     "set_code": "SOA",
     "collector_number": "53",
-    "prezzo": 1.42,
+    "prezzo": 1.44,
     "foil": false,
     "finish": "normal",
     "language": "de",
     "frame_effects": "inverted,showcase",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:07:00.669146"
+    "ultimo_aggiornamento": "2026-11-29T17:17:02.722941"
   },
   "SOS_180_foil_de": {
     "nome": "Colorstorm Stallion",
@@ -556,7 +556,7 @@
     "language": "de",
     "frame_effects": "",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:07:01.145947"
+    "ultimo_aggiornamento": "2026-11-29T17:17:03.114623"
   },
   "SOA_93_normal_de": {
     "nome": "Dismember",
@@ -569,7 +569,7 @@
     "language": "de",
     "frame_effects": "showcase",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:07:01.619153"
+    "ultimo_aggiornamento": "2026-11-29T17:17:03.562990"
   },
   "SOS_339_normal_de": {
     "nome": "Emeritus of Abundance // Regrowth",
@@ -582,7 +582,7 @@
     "language": "de",
     "frame_effects": "extendedart",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:07:02.046703"
+    "ultimo_aggiornamento": "2026-11-29T17:17:03.940105"
   },
   "SOA_50_normal_de": {
     "nome": "Berserk",
@@ -595,46 +595,46 @@
     "language": "de",
     "frame_effects": "inverted,showcase",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:07:02.516830"
+    "ultimo_aggiornamento": "2026-11-29T17:17:04.392452"
   },
   "SOC_81_normal_de": {
     "nome": "Naktamun Lorespinner // Wheel of Fortune",
     "set": "Secrets of Strixhaven Commander",
     "set_code": "SOC",
     "collector_number": "81",
-    "prezzo": 2.08,
+    "prezzo": 2.1,
     "foil": false,
     "finish": "normal",
     "language": "de",
     "frame_effects": "extendedart",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:07:02.959683"
+    "ultimo_aggiornamento": "2026-11-29T17:17:04.857786"
   },
   "SOA_49_foil_de": {
     "nome": "Awaken the Woods",
     "set": "Secrets of Strixhaven Mystical Archive",
     "set_code": "SOA",
     "collector_number": "49",
-    "prezzo": 11.57,
+    "prezzo": 11.71,
     "foil": true,
     "finish": "foil",
     "language": "de",
     "frame_effects": "inverted,showcase",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:07:03.425370"
+    "ultimo_aggiornamento": "2026-11-29T17:17:05.365137"
   },
   "SOS_259_foil_de": {
     "nome": "Petrified Hamlet",
     "set": "Secrets of Strixhaven",
     "set_code": "SOS",
     "collector_number": "259",
-    "prezzo": 1.54,
+    "prezzo": 1.65,
     "foil": true,
     "finish": "foil",
     "language": "de",
     "frame_effects": "",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:07:03.905594"
+    "ultimo_aggiornamento": "2026-11-29T17:17:05.856520"
   },
   "SOA_2_foil_de": {
     "nome": "Angel's Grace",
@@ -647,20 +647,20 @@
     "language": "de",
     "frame_effects": "showcase,inverted",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:07:04.295009"
+    "ultimo_aggiornamento": "2026-11-29T17:17:06.261530"
   },
   "SOA_53_foil_ja": {
     "nome": "Glimpse of Nature",
     "set": "Secrets of Strixhaven Mystical Archive",
     "set_code": "SOA",
     "collector_number": "53",
-    "prezzo": 1.46,
+    "prezzo": 1.42,
     "foil": true,
     "finish": "foil",
     "language": "ja",
     "frame_effects": "inverted,showcase",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:07:04.680247"
+    "ultimo_aggiornamento": "2026-11-29T17:17:06.637481"
   },
   "SOS_305_normal_de": {
     "nome": "Sundown Pass",
@@ -673,20 +673,20 @@
     "language": "de",
     "frame_effects": "inverted",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:07:05.143274"
+    "ultimo_aggiornamento": "2026-11-29T17:17:07.103306"
   },
   "SOC_57_normal_de": {
     "nome": "Turbulent Springs",
     "set": "Secrets of Strixhaven Commander",
     "set_code": "SOC",
     "collector_number": "57",
-    "prezzo": 6.13,
+    "prezzo": 6.05,
     "foil": false,
     "finish": "normal",
     "language": "de",
     "frame_effects": "",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:07:05.598925"
+    "ultimo_aggiornamento": "2026-11-29T17:17:07.567147"
   },
   "SOS_15_foil_de": {
     "nome": "Erode",
@@ -699,7 +699,7 @@
     "language": "de",
     "frame_effects": "",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:07:06.071811"
+    "ultimo_aggiornamento": "2026-11-29T17:17:08.048005"
   },
   "SOA_147_foil_ja": {
     "nome": "Disdainful Stroke",
@@ -712,33 +712,33 @@
     "language": "ja",
     "frame_effects": "showcase",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:07:06.430423"
+    "ultimo_aggiornamento": "2026-11-29T17:17:08.357135"
   },
   "SOA_159_foil_ja": {
     "nome": "Feed the Swarm",
     "set": "Secrets of Strixhaven Mystical Archive",
     "set_code": "SOA",
     "collector_number": "159",
-    "prezzo": 10.78,
+    "prezzo": 10.63,
     "foil": true,
     "finish": "foil",
     "language": "ja",
     "frame_effects": "showcase",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:07:06.746612"
+    "ultimo_aggiornamento": "2026-11-29T17:17:08.685451"
   },
   "SOA_9_normal_de": {
     "nome": "Reprieve",
     "set": "Secrets of Strixhaven Mystical Archive",
     "set_code": "SOA",
     "collector_number": "9",
-    "prezzo": 1.33,
+    "prezzo": 1.27,
     "foil": false,
     "finish": "normal",
     "language": "de",
     "frame_effects": "inverted,showcase",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:07:07.210587"
+    "ultimo_aggiornamento": "2026-11-29T17:17:09.121006"
   },
   "SOS_297_foil_de": {
     "nome": "Wildgrowth Archaic",
@@ -751,45 +751,45 @@
     "language": "de",
     "frame_effects": "inverted",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:07:07.679964"
+    "ultimo_aggiornamento": "2026-11-29T17:17:09.560476"
   },
   "SOA_92_normal_ja": {
     "nome": "Culling the Weak",
     "set": "Secrets of Strixhaven Mystical Archive",
     "set_code": "SOA",
     "collector_number": "92",
-    "prezzo": 9.29,
+    "prezzo": 9.22,
     "foil": false,
     "finish": "normal",
     "language": "ja",
     "frame_effects": "showcase",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:07:08.024062"
+    "ultimo_aggiornamento": "2026-11-29T17:17:09.887565"
   },
   "SOS_259_normal_de": {
     "nome": "Petrified Hamlet",
     "set": "Secrets of Strixhaven",
     "set_code": "SOS",
     "collector_number": "259",
-    "prezzo": 1.2,
+    "prezzo": 1.26,
     "foil": false,
     "finish": "normal",
     "language": "de",
     "frame_effects": "",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:07:08.319034"
+    "ultimo_aggiornamento": "2026-11-29T17:17:10.138521"
   },
   "SOS_263_foil_de": {
     "nome": "Stormcarved Coast",
     "set": "Secrets of Strixhaven",
     "set_code": "SOS",
     "collector_number": "263",
-    "prezzo": 2.39,
+    "prezzo": 2.33,
     "foil": true,
     "finish": "foil",
     "language": "de",
     "frame_effects": "",
     "quantity": 1,
-    "ultimo_aggiornamento": "2026-11-29T08:07:08.780336"
+    "ultimo_aggiornamento": "2026-11-29T17:17:10.573233"
   }
 }
